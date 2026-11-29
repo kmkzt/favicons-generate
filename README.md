@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is no longer maintained and has been archived (2026-11).**
+> The published npm package(s) remain available, but no further updates, bug fixes or security patches will be made.
+> Feel free to fork it. / このリポジトリはメンテナンスを終了し、アーカイブしました。npm パッケージはそのまま使えますが、今後の更新はありません。
+
 # favicons-generate
 [![npm version](https://badge.fury.io/js/favicons-generate.svg)](https://www.npmjs.com/package/favicons-generate) [![npm](https://img.shields.io/npm/dt/favicons-generate.svg)](https://www.npmjs.com/package/favicons-generate)
 
